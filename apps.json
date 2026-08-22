@@ -1,0 +1,14 @@
+[
+  {
+    "name": "Blue Potato",
+    "description": "Powerful, driverless Bluetooth media remote",
+    "imageUrl": "https://pm2.pp.ua/assets/blue-potato/icon.webp",
+    "link": "https://play.google.com/store/apps/details?id=borys.kotliarov.bluepotato"
+  },
+  {
+    "name": "Speedometer",
+    "description": "The speedometer uses GPS to determine speed and distance.",
+    "imageUrl": "https://pm2.pp.ua/assets/speedometr/icon.webp",
+    "link": "https://play.google.com/store/apps/details?id=ua.pp.pm2.speedometr"
+  }
+]
