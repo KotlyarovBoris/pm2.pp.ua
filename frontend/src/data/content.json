@@ -1,0 +1,142 @@
+{
+    "navigation": {
+        "links": [
+            {
+                "href": "/#apps",
+                "label": "Apps"
+            },
+            {
+                "href": "/#games",
+                "label": "Games"
+            },
+            {
+                "href": "/#contacts",
+                "label": "Contacts"
+            }
+        ],
+        "contact": "Get in touch",
+        "ariaLabel": "Main navigation"
+    },
+    "footer": {
+        "description": "A small studio for big Android ideas.",
+        "links": [
+            {
+                "href": "/#apps",
+                "label": "Apps"
+            },
+            {
+                "href": "/#contacts",
+                "label": "Contacts"
+            },
+            {
+                "href": "mailto:feedbackspring.lab@gmail.com",
+                "label": "feedbackspring.lab@gmail.com"
+            }
+        ],
+        "copyright": "© 2026 Spring lab. All rights reserved."
+    },
+    "home": {
+        "brand": "Spring lab.",
+        "heroTitle": [
+            "Useful things.",
+            "Made with care."
+        ],
+        "heroCopy": "Apps and games without hidden subscriptions. Made with respect for your time, data, and attention.",
+        "heroButton": "Explore projects",
+        "signals": [
+            "Works offline",
+            "Minimal permissions",
+            "Optimized performance"
+        ],
+        "approachKicker": "01 / Approach",
+        "approachTitle": [
+            "Technology that",
+            "needs no manual."
+        ],
+        "approachCopy": "We create tools and entertainment that solve real problems and create emotion without unnecessary distractions.",
+        "appsKicker": "02 / Showcase",
+        "appsTitle": "Selected projects",
+        "allProjects": "All projects",
+        "gamesKicker": "03 / Games",
+        "gamesTitle": "Made to rest"
+    },
+    "features": [
+        {
+            "title": "High speed",
+            "text": "Minimal resource use, instant response."
+        },
+        {
+            "title": "Privacy first",
+            "text": "Only the permissions that matter."
+        },
+        {
+            "title": "Regular updates",
+            "text": "We keep improving and supporting our projects."
+        },
+        {
+            "title": "Fair monetization",
+            "text": "Useful features without misleading tricks."
+        }
+    ],
+    "contacts": {
+        "kicker": "04 / Contact",
+        "title": [
+            "Let's make",
+            "something good."
+        ],
+        "copy": "Have an idea, question, or proposal? Reach out in whichever way works for you.",
+        "items": [
+            {
+                "label": "Email",
+                "value": "feedbackspring.lab@gmail.com",
+                "href": "mailto:feedbackspring.lab@gmail.com"
+            },
+            {
+                "label": "Telegram",
+                "value": "@spring_lab",
+                "href": "https://t.me/spring_lab?direct"
+            }
+        ]
+    },
+    "projectPage": {
+        "notFound": "Project not found",
+        "backHome": "Back to home",
+        "backProjects": "All projects",
+        "android": "Android",
+        "appType": "App",
+        "gameType": "Game",
+        "install": "Install",
+        "videoReview": "Video review",
+        "aboutKicker": "About the project",
+        "aboutTitle": [
+            "Designed for",
+            "real life."
+        ],
+        "feedback": {
+            "bugReportTitle": "Bug Report",
+            "bugReportText": "If you have noticed a bug, you can",
+            "bugReportLinkLabel": "report it here",
+            "featureRequestTitle": "Feature Request",
+            "featureRequestText": "If you would like to suggest extending the current functionality, you can",
+            "featureRequestLinkLabel": "request it here",
+            "unavailable": "Link unavailable",
+            "ariaLabel": "Project feedback"
+        }
+    },
+    "gallery": {
+        "close": "Close screenshot",
+        "previous": "Previous screenshot",
+        "next": "Next screenshot",
+        "choose": "Choose a screenshot",
+        "show": "Show screenshot {number}",
+        "zoom": "Enlarge screenshot {number}",
+        "screen": "Screen {number}",
+        "placeholder": "Image placeholder",
+        "screenshot": "Screenshot {number}"
+    },
+    "projectCard": {
+        "details": "Details",
+        "download": "Install",
+        "firstScreenAlt": "{name}: screenshot"
+    }
+}
