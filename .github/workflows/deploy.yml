@@ -22,9 +22,12 @@ jobs:
           cache-dependency-path: frontend/package-lock.json
       - name: Install dependencies
         run: npm ci
-        working-directory: ./frontend # переходим в папку с React
+        working-directory: ./frontend
       - name: Build project
         run: npm run build
+        working-directory: ./frontend
+      - name: Configure Routing for GitHub Pages
+        run: cp dist/index.html dist/404.html
         working-directory: ./frontend
       - name: Deploy to gh-pages branch
         uses: peaceiris/actions-gh-pages@v4
