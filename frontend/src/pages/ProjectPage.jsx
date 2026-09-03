@@ -1,8 +1,9 @@
-import { ArrowLeft, Check, Download, Play } from "lucide-react";
+import { ArrowLeft, Check, Download } from "lucide-react";
 import { Link, useParams } from "react-router-dom";
 import { ScreenshotSlider } from "../components/projects/ScreenshotSlider";
 import { ProjectIcon } from "../components/projects/ProjectIcon";
 import { ProjectFeedback } from "../components/projects/ProjectFeedback";
+import { YoutubeEmbed } from "../components/projects/YoutubeEmbed";
 import { projects } from "../data/apps";
 import content from "../data/content.json";
 
@@ -46,35 +47,25 @@ function ProjectInfo({ project }) {
         >
           <Download size={17} /> {content.projectPage.install}
         </a>
-        <button
-          className="button button-ghost button-large"
-          type="button"
-          disabled={!project.videoUrl}
-          onClick={() =>
-            project.videoUrl &&
-            window.open(project.videoUrl, "_blank", "noopener,noreferrer")
-          }
-        >
-          <Play size={16} /> {content.projectPage.videoReview}
-        </button>
+        <YoutubeEmbed project={project} content={content} />
       </div>
     </div>
   );
 }
 
-function ProjectDescription({ description }) {
+function ProjectDescription({ project }) {
   return (
     <section className="detail-description">
       <div className="detail-description-heading">
         <p className="kicker">{content.projectPage.aboutKicker}</p>
         <h2>
-          {content.projectPage.aboutTitle[0]}
+          {project.slogan.p1}
           <br />
-          <em>{content.projectPage.aboutTitle[1]}</em>
+          <em>{project.slogan.p2}</em>
         </h2>
       </div>
       <div className="detail-description-copy">
-        <p>{description}</p>
+        <p>{project.description}</p>
       </div>
     </section>
   );
@@ -106,7 +97,7 @@ export function ProjectPage() {
           <ProjectInfo project={project} />
           <ScreenshotSlider project={project} />
         </div>
-        <ProjectDescription description={project.description} />
+        <ProjectDescription project={project} />
         <ProjectFeedback project={project} />
       </div>
     </section>
